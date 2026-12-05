@@ -11,7 +11,7 @@ The within-10% metric is tolerance accuracy, not classification accuracy.
 """
 import argparse
 import json
-from pathlib importt Path
+from pathlib import Path
 
 import numpy as np
 import pandas as pd
